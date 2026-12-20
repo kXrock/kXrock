@@ -18,8 +18,8 @@ Computer Science graduate from Özyeğin (2026). I took Hedian from idea to the 
 
 <table>
   <tr>
-    <td width="72"><a href="https://apps.apple.com/app/id6820277478"><img src="assets/rocco.png" width="56" alt="Rocco" /></a></td>
-    <td><b><a href="https://apps.apple.com/app/id6820277478">Rocco</a></b><br />Real chores grow a virtual home. iOS, live on the App Store.</td>
+    <td width="72"><a href="https://rocco.keremkaya.dev/"><img src="assets/rocco.png" width="56" alt="Rocco" /></a></td>
+    <td><b><a href="https://rocco.keremkaya.dev/">Rocco</a></b><br />Real chores grow a virtual home. iOS, live on the App Store.</td>
   </tr>
   <tr>
     <td><a href="https://hedian.app"><img src="assets/hedian.png" width="56" alt="Hedian" /></a></td>
